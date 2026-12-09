@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteBase /PHP_Task/
+
+RewriteRule ^api/products$ api/products.php [QSA,L]
+RewriteRule ^api/products/([0-9]+)$ api/product.php?id=$1 [QSA,L]

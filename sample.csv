@@ -1,0 +1,8 @@
+product_code,product_name,category,price,quantity,status
+P100,Pen,Stationery,10,50,1
+P101,Pencil,Stationery,5,80,1
+P102,Water Bottle,Kitchen,120,25,1
+,Empty Name,Kitchen,50,10,1
+P101,Duplicate Pencil,Stationery,6,10,1
+P103,Bad Price,Kitchen,abc,10,1
+~
